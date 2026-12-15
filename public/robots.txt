@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # XML Sitemap Location
-Sitemap: https://futurefinger.github.io/Official_Website/sitemap.xml
+Sitemap: https://futurefingertech.com/sitemap.xml

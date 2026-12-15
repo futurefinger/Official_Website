@@ -220,5 +220,201 @@ export const productsData: ProductItem[] = [
     ],
     ctaText: 'Initiate Enterprise Discovery',
     ctaLink: '/request-quote'
+  },
+  {
+    id: 'campus-os',
+    slug: 'campus-os',
+    name: 'Campus OS™ School & College ERP',
+    tagline: 'Multi-Tenant K-12 & Higher Education Management Platform + Mobile App',
+    category: 'EdTech & Campus Management SaaS',
+    status: 'Live',
+    version: 'v3.2-Enterprise',
+    description: 'Campus OS™ unifies admissions, student lifecycle, automated fee collection with GST/receipt generation, examination report cards, transport GPS tracking, and instant parent WhatsApp & mobile notifications.',
+    problemSolved: 'Schools and colleges struggle with disconnected registers, fee reconciliation delays, and poor parent-teacher communication. Campus OS™ provides one unified cloud & mobile portal.',
+    keyFeatures: [
+      'Multi-Tenant Institutional Portal: Manage single campuses or multi-branch school groups from one super-admin console',
+      'Automated Fee Ledger & UPI Receipts: Instant online fee collection, late-fee automation, and ledger reconciliation',
+      'Parent & Student Flutter Mobile App: Real-time attendance alerts, homework circulars, timetable, and exam results',
+      'Exam & Report Card Generator: Automated marksheet synthesis, grading schemas, and downloadable PDF transcripts',
+      'Biometric & RFID Attendance Sync: Direct integration with campus gates and classroom attendance terminals'
+    ],
+    targetAudience: [
+      'K-12 public and private schools',
+      'Coaching institutes, colleges, and multi-campus education trusts'
+    ],
+    technicalOverview: [
+      'Web Stack: Laravel 11 / PHP 8.2+ & React Admin Dashboard',
+      'Mobile Stack: Cross-platform Flutter Android & iOS Parent/Student Apps',
+      'Notifications: Integrated WhatsApp Business alerts & SMS gateways'
+    ],
+    businessBenefits: [
+      'Cuts administrative fee-collection workload by 75%',
+      'Eliminates manual report-card errors and parent follow-up bottlenecks',
+      'Zero per-student SaaS bloat with flexible institutional licensing'
+    ],
+    ctaText: 'Book Campus OS™ Live Demo',
+    ctaLink: '/contact?product=CampusOS'
+  },
+  {
+    id: 'stockflow-pos',
+    slug: 'stockflow-pos',
+    name: 'StockFlow™ POS & Multi-Warehouse ERP',
+    tagline: 'High-Speed Barcode Retail Billing, Inventory Sync & GST Invoicing',
+    category: 'Retail POS & Inventory ERP',
+    status: 'Live',
+    version: 'v4.0-Perpetual',
+    description: 'StockFlow™ is a full-stack retail Point-of-Sale and multi-warehouse inventory ERP built for supermarkets, pharmacies, hardware stores, and multi-branch distributors requiring fast barcode billing, thermal receipt printing, and real-time stock control.',
+    problemSolved: 'Retailers suffer stockouts, billing counter queues, and GST mismatch penalties across branches. StockFlow™ synchronizes POS counters, warehouse transfers, supplier ledgers, and tax invoices instantaneously.',
+    keyFeatures: [
+      'Sub-Second Barcode POS Terminal: Instant barcode scanning, split payments (Cash/Card/UPI), and ESC/POS thermal printing',
+      'Multi-Warehouse Stock Transfers: Live inventory counts across showrooms, godowns, and retail outlets',
+      'Kitchen Display & Customer Display PWA: Built-in support for restaurants, cafes, and quick-service retail',
+      'GST & HSN Compliant Invoicing: Automated CGST/SGST/IGST billing, credit notes, and supplier purchase returns',
+      'Zero External Lock-In License: Perpetual deployment under full Future Finger Technologies ownership'
+    ],
+    targetAudience: [
+      'Retail supermarkets, pharmacies, electronics, and apparel stores',
+      'Multi-branch wholesale & B2B distribution warehouses',
+      'Quick-service restaurants and franchise chains'
+    ],
+    technicalOverview: [
+      'Backend: Laravel / PHP 8.2+ & PostgreSQL/MySQL/SQLite',
+      'Hardware: USB/Bluetooth Barcode Scanners & 58mm/80mm Thermal Printers',
+      'Architecture: Role-gated cashier, store manager, and super-admin dashboards'
+    ],
+    businessBenefits: [
+      '3x faster checkout speeds at retail billing counters',
+      'Real-time shrinkage detection and low-stock reorder alerts',
+      '100% GST-ready accounting exports every month'
+    ],
+    ctaText: 'Deploy StockFlow™ POS ERP',
+    ctaLink: '/request-quote?product=StockFlowPOS'
+  },
+  {
+    id: 'multimart',
+    slug: 'multimart',
+    name: 'Future Finger MultiMart™ Marketplace',
+    tagline: 'Enterprise Multi-Vendor E-Commerce Cloud (Web Store + Customer & Vendor Apps)',
+    category: 'Multi-Vendor E-Commerce SaaS',
+    status: 'Live',
+    version: 'v2.8-Marketplace',
+    description: 'Future Finger MultiMart™ delivers a complete Amazon/Flipkart-grade multi-vendor marketplace ecosystem featuring a fast web storefront, super-admin commission engine, Seller/Vendor Flutter app, and Customer mobile app.',
+    problemSolved: 'Building a scalable multi-vendor marketplace with seller payouts, shipping zones, COD verification, and native apps takes years from scratch. MultiMart™ launches production-ready marketplaces in days.',
+    keyFeatures: [
+      'Web Storefront + Admin Console + Dual Flutter Apps (Customer & Vendor Hubs)',
+      'Automated Seller Commissions & Payout Wallet: Configurable category commissions and settlement ledgers',
+      'WhatsApp COD Verification & Logistics Sync: Reduces fake COD RTO losses with automated 1-tap customer confirmation',
+      'Multi-Currency & Multi-Payment Gateway: Supports UPI, Razorpay, Stripe, PayTM, and Cash on Delivery'
+    ],
+    targetAudience: [
+      'B2B & D2C marketplace startups and hyperlocal delivery brands',
+      'Wholesale aggregators onboarding regional manufacturers and sellers'
+    ],
+    technicalOverview: [
+      'Web & API: Laravel + FastAPI / Next.js High-Throughput Backend',
+      'Mobile Apps: Native-grade Flutter Android & iOS builds',
+      'Live Store Instance: https://ecommerce.futurefingertech.com'
+    ],
+    businessBenefits: [
+      'Launch complete web + mobile commerce presence 10x faster',
+      'Full white-label brand sovereignty with zero marketplace transaction tax'
+    ],
+    repositoryUrl: 'https://ecommerce.futurefingertech.com',
+    ctaText: 'Explore Live E-Commerce Suite',
+    ctaLink: '/contact?product=MultiMart'
+  },
+  {
+    id: 'playstore-portfolio',
+    slug: 'playstore-portfolio',
+    name: 'Google Play Store Portfolio (21 Live Apps)',
+    tagline: '21 Production Android Games & Utility Apps Live on Google Play Store',
+    category: 'Mobile Games & Consumer Apps',
+    status: 'Live',
+    version: '21 Published Titles',
+    description: 'Future Finger Technologies owns and operates 21 published titles on the official Google Play Developer Store (Jungle Run, Monkey Master, AI Chess Master, Missing Word Game, Sudoku Classic, Ludo Rumble, HabitFlow, and more)—serving both global players and serving as live engineering proof for enterprise mobile clients.',
+    problemSolved: 'Clients hiring app agencies rarely get verifiable production proof. Our 21 live Play Store apps prove our ability to pass Play Console policy, 16 KB ELF alignment, AdMob monetization, and 60fps stability.',
+    keyFeatures: [
+      '21 Live Google Play Titles across Action, Puzzle, Board, Educational, and Productivity categories',
+      '16 KB ELF Page Size Compliance & Play Automatic Protection Hardening',
+      'Zero-Crash 60 FPS Native Android & Flutter Game/App Architectures',
+      'Integrated AdMob Rewarded & Interstitial Monetization Pipelines'
+    ],
+    targetAudience: [
+      'Mobile gamers and utility app users worldwide',
+      'Enterprise clients evaluating Future Finger Technologies for custom Android/iOS builds'
+    ],
+    technicalOverview: [
+      'Developer Store: https://play.google.com/store/apps/dev?id=5734720043341604565',
+      'Flagship Titles: AI Chess Master, Jungle Run, Monkey Master, Missing Word, Sudoku Classic',
+      'Compliance: minSdk 24+, 64-bit ARMv8 + 16 KB aligned native builds'
+    ],
+    businessBenefits: [
+      'Verifiable public portfolio on Google Play Store before signing any mobile contract',
+      'Proven end-to-end Play Console release, ASO, and AdMob monetization expertise'
+    ],
+    repositoryUrl: 'https://play.google.com/store/apps/dev?id=5734720043341604565',
+    ctaText: 'Build Your Mobile App With Us',
+    ctaLink: '/services/mobile-application-development'
+  },
+  {
+    id: 'digipay-gateway',
+    slug: 'digipay-gateway',
+    name: 'DigiPay™ Sovereign Payment & UPI Gateway',
+    tagline: 'Instant Dynamic UPI QR, GST Invoicing & Escrow Settlement Infrastructure',
+    category: 'FinTech & Payment Infrastructure',
+    status: 'Live',
+    version: 'v2.1-FinTech',
+    description: 'DigiPay™ powers dynamic UPI QR code generation, multi-currency GST invoicing (SAC 998313/998314), milestone escrow billing, and automated payment reconciliation for enterprises and digital platforms.',
+    problemSolved: 'B2B service firms and SaaS platforms waste time manually generating tax invoices, chasing partial milestones, and reconciling UPI/bank transfers.',
+    keyFeatures: [
+      'Dynamic Zero-Fee UPI QR Engine with embedded invoice amounts and transaction references',
+      'Statutory GST Calculator: Automatic Intra-State (CGST/SGST) vs Inter-State (IGST) & 0% Export LUT compliance',
+      '30/40/30 Milestone Escrow Contracts with automated payment reminders'
+    ],
+    targetAudience: [
+      'B2B SaaS vendors, digital agencies, and fintech merchants',
+      'MSME enterprises automating domestic and international receivables'
+    ],
+    technicalOverview: [
+      'Core: Python / PHP REST Webhook Gateway with cryptographic receipt hashing',
+      'Standards: NPCI UPI URI Spec + Indian GST SAC 998313/998314'
+    ],
+    businessBenefits: [
+      'Faster client milestone settlements via 1-tap UPI QR scanning',
+      'Zero tax calculation errors across domestic and export invoices'
+    ],
+    ctaText: 'Integrate DigiPay™ Invoicing',
+    ctaLink: '/contact?product=DigiPay'
+  },
+  {
+    id: 'salesman-ai',
+    slug: 'salesman-ai',
+    name: 'Salesman™ Autonomous AI Revenue Fleet',
+    tagline: '24/7 Multi-Agent B2B Lead Discovery, Proposal Generator & Closer Command',
+    category: 'Autonomous Sales & Revenue AI',
+    status: 'Live',
+    version: 'v5.0-Command',
+    description: 'Salesman™ is Future Finger Technologies’ proprietary multi-agent AI revenue orchestration platform featuring specialized regional sales officers (India, US/UK, APAC, MENA), 1-click SOW/Proposal generation, CRM lead pipelines, and strict human-approval reality gates.',
+    problemSolved: 'Growing IT and SaaS companies miss leads across time zones and struggle to draft fast custom technical proposals. Salesman™ qualifies leads and builds tailored SOW proposals in seconds.',
+    keyFeatures: [
+      'Multi-Region AI Sales Squad (Aaryan, Marcus, Kenji, Zayd, Priya) coordinated by AI C-Suite governance',
+      '1-Click Multi-Currency Proposal, Scope Estimator & Legal MSA Generator',
+      'Strict Anti-Spam Reality Gate & Section 65B Cryptographic Execution Evidence Ledger',
+      'Live Integrated Portal at https://salesman.futurefingertech.com'
+    ],
+    targetAudience: [
+      'B2B software agencies, SaaS sales teams, and enterprise growth departments'
+    ],
+    technicalOverview: [
+      'Backend: Python 3.12 Async HTTP + SQLite WAL + Multi-Agent Orchestrator',
+      'Security: Role-gated session authentication & zero-leakage credential vaults'
+    ],
+    businessBenefits: [
+      'Sub-15-second lead qualification and rapid commercial proposal turnaround',
+      'Zero hallucination metrics backed by cryptographic execution ledgers'
+    ],
+    repositoryUrl: 'https://salesman.futurefingertech.com',
+    ctaText: 'Open Salesman™ AI Fleet Portal',
+    ctaLink: '/contact?product=SalesmanAI'
   }
 ];

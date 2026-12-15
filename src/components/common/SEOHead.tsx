@@ -29,7 +29,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   ]
 }) => {
   const location = useLocation();
-  const siteUrl = 'https://futurefinger.github.io/Official_Website';
+  const siteUrl = 'https://futurefingertech.com';
   const fullUrl = canonicalUrl || `${siteUrl}${location.pathname}`;
   const fullTitle = `${title} | Future Finger Technologies`;
 

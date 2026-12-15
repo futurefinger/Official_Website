@@ -11,10 +11,14 @@ import {
   Lock 
 } from 'lucide-react';
 import { companyData } from '../../data/companyData';
+import { Interactive3DBackground } from '../3d/Interactive3DBackground';
+import { Tilt3DCard } from '../3d/Tilt3DCard';
 
 export const HeroSection: React.FC = () => {
   return (
     <section className="relative pt-8 pb-20 md:pt-16 md:pb-32 overflow-hidden">
+      {/* Interactive 3D WebGL-style Polyhedron & Neural Mesh */}
+      <Interactive3DBackground />
       {/* Background radial gradients */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-gradient-to-tr from-brand-600/15 via-cyan-500/10 to-indigo-600/15 blur-[120px] pointer-events-none rounded-full" />
       <div className="absolute top-0 right-0 w-80 h-80 bg-cyan-500/10 blur-[90px] pointer-events-none" />
@@ -90,7 +94,8 @@ export const HeroSection: React.FC = () => {
 
           {/* Right Column: Original Interactive Abstract Technology Visualizer */}
           <div className="lg:col-span-5 relative">
-            <div className="relative mx-auto max-w-md lg:max-w-none">
+            <Tilt3DCard className="relative mx-auto max-w-md lg:max-w-none">
+              <div className="relative">
               
               {/* Outer Glow Halo */}
               <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/20 via-brand-500/10 to-indigo-600/20 rounded-3xl blur-2xl transform scale-95" />
@@ -186,6 +191,7 @@ export const HeroSection: React.FC = () => {
               </div>
 
             </div>
+            </Tilt3DCard>
           </div>
 
         </div>

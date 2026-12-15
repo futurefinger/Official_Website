@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Shield, Bot, CheckCircle2, Download, ExternalLink } from 'lucide-react';
 import { ProductItem } from '../../types';
+import { Tilt3DCard } from '../3d/Tilt3DCard';
 
 interface ProductCardProps {
   product: ProductItem;
@@ -11,7 +12,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const isXShield = product.id === 'xsheild';
 
   return (
-    <div className="group relative flex flex-col justify-between p-6 md:p-8 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/40 hover:bg-slate-900/95 shadow-xl hover:shadow-cyan-500/10 transition-all duration-300">
+    <Tilt3DCard className="h-full">
+    <div className="group relative h-full flex flex-col justify-between p-6 md:p-8 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/40 hover:bg-slate-900/95 shadow-xl hover:shadow-cyan-500/10 transition-all duration-300">
       <div>
         {/* Header Status & Category */}
         <div className="flex items-center justify-between mb-4">
@@ -103,5 +105,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         )}
       </div>
     </div>
+    </Tilt3DCard>
   );
 };

@@ -178,7 +178,7 @@ export const HomePage: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {productsData.slice(0, 4).map((product) => (
+            {productsData.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
           </div>
