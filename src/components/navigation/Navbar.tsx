@@ -351,14 +351,16 @@ export const Navbar: React.FC = () => {
             {/* Header Right Actions */}
             <div className="hidden lg:flex items-center gap-3">
               {/* HRMS SaaS Live Portal CTA */}
-              <Link
-                to="/hrms"
+              <a
+                href="https://hrms.futurefingertech.com/login"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-300 text-xs font-semibold hover:bg-emerald-900/70 hover:text-emerald-200 transition-all shadow-sm group"
-                title="WorkSphere HRMS SaaS & Contract Lifecycle Management"
+                title="WorkSphere HRMS SaaS Live Portal (hrms.futurefingertech.com)"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span>HRMS Portal</span>
-              </Link>
+              </a>
 
               {/* Search Modal Trigger */}
               <button
@@ -385,14 +387,16 @@ export const Navbar: React.FC = () => {
 
             {/* Mobile Actions: HRMS Badge + Search + Hamburger Button */}
             <div className="flex lg:hidden items-center gap-1.5 sm:gap-2">
-              <Link
-                to="/hrms"
+              <a
+                href="https://hrms.futurefingertech.com/login"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-emerald-950/80 border border-emerald-500/50 text-emerald-300 text-xs font-semibold hover:bg-emerald-900/80 shadow-sm"
-                title="Launch HRMS SaaS Portal"
+                title="Launch Live HRMS SaaS Portal (hrms.futurefingertech.com)"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                 <span>HRMS</span>
-              </Link>
+              </a>
 
               <button
                 onClick={() => setSearchModalOpen(true)}
@@ -486,13 +490,15 @@ export const Navbar: React.FC = () => {
 
             {/* CTAs */}
             <div className="pt-4 space-y-2.5">
-              <Link
-                to="/hrms"
+              <a
+                href="https://hrms.futurefingertech.com/login"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-center text-xs font-bold text-emerald-300 bg-emerald-950/80 border border-emerald-500/40 shadow-sm"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span>Launch Live HRMS SaaS Portal</span>
-              </Link>
+              </a>
               <Link
                 to="/request-quote"
                 className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-center text-sm font-semibold text-white bg-gradient-to-r from-brand-600 via-cyan-600 to-indigo-600 shadow-lg shadow-brand-500/20"

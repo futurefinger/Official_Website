@@ -100,7 +100,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-slate-200"
           >
             <ExternalLink className="w-3 h-3" />
-            <span>Repository</span>
+            <span>{product.repositoryUrl.includes('github.com') ? 'Repository' : 'Live Portal'}</span>
           </a>
         )}
       </div>

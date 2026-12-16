@@ -76,8 +76,9 @@ export const productsData: ProductItem[] = [
       'Empowers employees with instant transparent access to their payroll history',
       'Maintains 100% compliance with regional statutory labor regulations'
     ],
+    repositoryUrl: 'https://hrms.futurefingertech.com/login',
     ctaText: 'Launch Live HRMS SaaS Portal',
-    ctaLink: '/hrms'
+    ctaLink: 'https://hrms.futurefingertech.com/login'
   },
   {
     id: 'fft-trace-x',
@@ -415,6 +416,6 @@ export const productsData: ProductItem[] = [
     ],
     repositoryUrl: 'https://salesman.futurefingertech.com',
     ctaText: 'Open Salesman™ AI Fleet Portal',
-    ctaLink: '/contact?product=SalesmanAI'
+    ctaLink: 'https://salesman.futurefingertech.com'
   }
 ];

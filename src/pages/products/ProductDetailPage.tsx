@@ -104,10 +104,14 @@ export const ProductDetailPage: React.FC = () => {
                 href={product.repositoryUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium text-xs text-slate-300 bg-slate-900 border border-slate-800 hover:text-white hover:border-slate-700 transition-colors"
+                className={
+                  product.repositoryUrl.includes('github.com')
+                    ? "inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium text-xs text-slate-300 bg-slate-900 border border-slate-800 hover:text-white hover:border-slate-700 transition-colors"
+                    : "inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-xs tracking-wider text-white bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-600/25 transition-all"
+                }
               >
-                <ExternalLink className="w-4 h-4 text-cyan-400" />
-                <span>View GitHub Mirror</span>
+                <ExternalLink className="w-4 h-4 text-cyan-200" />
+                <span>{product.repositoryUrl.includes('github.com') ? 'View GitHub Mirror' : product.ctaText}</span>
               </a>
             )}
 

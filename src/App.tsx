@@ -53,6 +53,23 @@ import { HRMSLoginPage } from './pages/hrms/HRMSLoginPage';
 // 404
 import { NotFoundPage } from './pages/common/NotFoundPage';
 
+const ExternalHrmsRedirect: React.FC = () => {
+  React.useEffect(() => {
+    window.location.replace('https://hrms.futurefingertech.com/login');
+  }, []);
+  return (
+    <div className="min-h-[60vh] flex flex-col items-center justify-center bg-slate-950 text-slate-200 px-4 text-center">
+      <p className="text-lg font-semibold mb-3">Redirecting to Future Finger Live HRMS Portal...</p>
+      <a
+        href="https://hrms.futurefingertech.com/login"
+        className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold"
+      >
+        Open hrms.futurefingertech.com
+      </a>
+    </div>
+  );
+};
+
 export const App: React.FC = () => {
   // Respect Vite base path (e.g. /Official_Website/)
   const rawBase = import.meta.env.BASE_URL || '/';
@@ -105,11 +122,9 @@ export const App: React.FC = () => {
           <Route path="/refund-policy" element={<RefundPolicyPage />} />
           <Route path="/intellectual-property" element={<IntellectualPropertyPage />} />
 
-          {/* HRMS SaaS Portal & Contract Lifecycle Management */}
-          <Route path="/hrms" element={<HRMSDashboardPage />} />
-          <Route path="/hrms/contracts" element={<HRMSContractsPage />} />
-          <Route path="/hrms/employees" element={<HRMSEmployeesPage />} />
-          <Route path="/hrms/login" element={<HRMSLoginPage />} />
+          {/* HRMS SaaS Portal -> Live Subdomain Redirect */}
+          <Route path="/hrms" element={<ExternalHrmsRedirect />} />
+          <Route path="/hrms/*" element={<ExternalHrmsRedirect />} />
 
           {/* 404 Fallback */}
           <Route path="*" element={<NotFoundPage />} />
