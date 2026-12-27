@@ -133,17 +133,17 @@ export const HomePage: React.FC = () => {
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-950/80 border border-cyan-800 text-xs text-cyan-300 font-mono mb-3">
-                17 SPECIALIZED ENGINEERING DOMAINS
+                18 SPECIALIZED ENGINEERING DOMAINS
               </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
                 Core Software Engineering Services
               </h2>
             </div>
             <Link
-              to="/services/website-development"
+              to="/services/domain-and-hosting"
               className="mt-4 md:mt-0 inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 hover:text-cyan-300"
             >
-              <span>Explore All 17 Services</span>
+              <span>Domains &amp; Hosting + All 18 Services</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

@@ -211,7 +211,7 @@ export const Navbar: React.FC = () => {
                           <span className="text-xs font-semibold text-white uppercase tracking-wider">
                             Specialized Engineering Services
                           </span>
-                          <p className="text-[11px] text-slate-400">17 Individual Production-Ready Capabilities</p>
+                          <p className="text-[11px] text-slate-400">18 Individual Production-Ready Capabilities</p>
                         </div>
                         <Link 
                           to="/contact" 
@@ -350,6 +350,16 @@ export const Navbar: React.FC = () => {
 
             {/* Header Right Actions */}
             <div className="hidden lg:flex items-center gap-3">
+              <a
+                href="https://hosting.futurefingertech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-950/70 border border-cyan-500/40 text-cyan-300 text-xs font-semibold hover:bg-cyan-900/70 hover:text-cyan-200 transition-all shadow-sm"
+                title="Domain Registration & Cloud Hosting Storefront (hosting.futurefingertech.com)"
+              >
+                <span>Domains &amp; Hosting</span>
+              </a>
+
               {/* HRMS SaaS Live Portal CTA */}
               <a
                 href="https://hrms.futurefingertech.com/login"
@@ -447,7 +457,7 @@ export const Navbar: React.FC = () => {
             {/* Mobile Services Section */}
             <div className="py-2 border-b border-slate-800">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Services (17)</span>
+                <span className="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Services (18)</span>
                 <span className="text-[11px] text-slate-400">All Individual Pages</span>
               </div>
               <div className="grid grid-cols-1 gap-1.5 text-xs text-slate-300 max-h-48 overflow-y-auto pr-1">
@@ -490,6 +500,14 @@ export const Navbar: React.FC = () => {
 
             {/* CTAs */}
             <div className="pt-4 space-y-2.5">
+              <a
+                href="https://hosting.futurefingertech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-center text-xs font-bold text-cyan-300 bg-cyan-950/80 border border-cyan-500/40 shadow-sm"
+              >
+                <span>Domains &amp; Cloud Hosting Store (hosting.futurefingertech.com)</span>
+              </a>
               <a
                 href="https://hrms.futurefingertech.com/login"
                 target="_blank"

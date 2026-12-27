@@ -34,7 +34,7 @@ export const ServiceDetailPage: React.FC = () => {
     provider: {
       '@type': 'Organization',
       name: 'Future Finger Technologies',
-      url: 'https://futurefinger.github.io/Official_Website'
+      url: 'https://futurefingertech.com'
     },
     description: service.shortDescription,
     serviceType: service.title,
@@ -74,6 +74,18 @@ export const ServiceDetailPage: React.FC = () => {
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-6">
+            {service.portalUrl && (
+              <a
+                href={service.portalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-xs tracking-wider text-white bg-gradient-to-r from-emerald-600 via-cyan-600 to-indigo-600 hover:from-emerald-500 hover:via-cyan-500 hover:to-indigo-500 shadow-lg shadow-emerald-500/25 transition-all"
+              >
+                <Globe className="w-4 h-4" />
+                <span>{service.portalLabel || 'Launch Live Portal'}</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+            )}
             <Link
               to={`/request-quote?service=${encodeURIComponent(service.title)}`}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-xs tracking-wider text-white bg-gradient-to-r from-brand-600 via-cyan-600 to-indigo-600 hover:from-brand-500 hover:via-cyan-500 hover:to-indigo-500 shadow-lg shadow-brand-500/25 transition-all"

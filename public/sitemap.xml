@@ -155,9 +155,15 @@
   </url>
   <url>
     <loc>https://futurefingertech.com/services/cybersecurity-solutions</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://futurefingertech.com/services/domain-and-hosting</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
 
   <!-- Products & Solutions -->

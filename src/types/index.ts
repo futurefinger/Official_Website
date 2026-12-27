@@ -11,6 +11,8 @@ export interface ServiceItem {
   technologies: string[];
   useCases: string[];
   faqs: { question: string; answer: string }[];
+  portalUrl?: string;
+  portalLabel?: string;
 }
 
 export type ProductStatus = 'Live' | 'Beta' | 'Development' | 'Planned';

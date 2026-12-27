@@ -663,5 +663,46 @@ export const servicesData: ServiceItem[] = [
         answer: 'Yes. Our specialized cyber forensics division utilizes forensic disk images, memory dumps, and trail analysis (powered by our FFT-TRACE-X tooling) to trace attack vectors and compile legally sound audit vaults.'
       }
     ]
+  },
+  {
+    id: 'domain-and-hosting',
+    slug: 'domain-and-hosting',
+    title: 'Domain Registration & Cloud Hosting',
+    heroTagline: 'ICANN-Accredited Domains, NVMe Web Hosting, KVM Cloud VPS, Business Email & SSL',
+    shortDescription: 'Official Future Finger Cloud & Domains Storefront powered by ResellerClub: instant .com/.in/.ai domain registration, cPanel NVMe hosting, KVM Cloud VPS, Titan/Google Workspace email, and 256-bit SSL.',
+    detailedDescription: 'Launch and scale your business online with enterprise cloud infrastructure directly through Future Finger Technologies. Our dedicated cloud storefront at https://hosting.futurefingertech.com/ (with branded ResellerClub Supersite on https://domains.futurefingertech.com/ and Partner Hub on https://partners.futurefingertech.com/) provides real-time domain search, cPanel Linux & Windows Plesk NVMe hosting, full-root KVM Cloud VPS servers, business email suites, and Wildcard SSL certificates with transparent INR/USD GST-compliant billing.',
+    icon: 'Globe',
+    portalUrl: 'https://hosting.futurefingertech.com/',
+    portalLabel: 'Open Live Domain & Hosting Store',
+    features: [
+      'Instant Domain Registration & Transfers across .com, .in, .co.in, .org, .net, .io, and .ai with free DNS & WHOIS privacy',
+      'High-Speed cPanel Linux NVMe SSD Hosting (starting at ₹149/mo) & Windows Plesk ASP.NET Hosting',
+      'Full-Root KVM Cloud VPS Servers (2–4 vCPU, 4–8 GB RAM, 60–120 GB NVMe, Dedicated IPv4 starting at ₹999/mo)',
+      'Corporate Business Email (Titan Mail from ₹69/inbox/mo) & Official Google Workspace Provisioning',
+      'Sectigo PositiveSSL & Wildcard SSL Certificates with 256-bit encryption and instant issuance',
+      'Turnkey Domain + Website + Hosting Annual Bundles & 24/7 Migration Rescue Support'
+    ],
+    deliverables: [
+      'Registered Domain Name under full client ownership with clean DNS records & WHOIS privacy',
+      'Provisioned cPanel / Plesk / KVM VPS Control Panel credentials with automated SSL',
+      'Configured corporate mailboxes (@yourcompany.com) with SPF, DKIM, and DMARC protection',
+      '100% GST-compliant tax invoices (SAC 998315) & SLA-backed uptime monitoring'
+    ],
+    technologies: ['ResellerClub / OrderBox', 'cPanel / WHM', 'Windows Plesk', 'KVM Cloud VPS', 'NVMe SSD', 'BIND DNS', 'Let\'s Encrypt & Sectigo SSL', 'Google Workspace'],
+    useCases: [
+      'Startups and MSMEs registering brand domains, business websites, and official company email',
+      'High-traffic web applications and SaaS platforms needing dedicated KVM Cloud VPS compute',
+      'Enterprises consolidating scattered domains, SSL renewals, and mailboxes under one GST-compliant partner'
+    ],
+    faqs: [
+      {
+        question: 'Where can I search domain availability and purchase hosting plans immediately?',
+        answer: 'Visit our official storefront at https://hosting.futurefingertech.com/ (or our ResellerClub Supersite at https://domains.futurefingertech.com/) to check live domain availability across .com, .in, .io, and .ai and order hosting, KVM VPS, email, and SSL packages.'
+      },
+      {
+        question: 'Do you handle full migration, DNS configuration, and SPF/DKIM/DMARC email setup?',
+        answer: 'Yes. Our cloud engineering squad migrates existing websites with zero downtime and configures authoritative A, MX, SPF, DKIM, DMARC, and SSL certificates as part of every managed hosting and VPS plan.'
+      }
+    ]
   }
 ];

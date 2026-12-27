@@ -152,8 +152,10 @@ export const Footer: React.FC = () => {
               <li><Link to="/services/ai-agent-development" className="hover:text-cyan-400 transition-colors">AI Agent Development</Link></li>
               <li><Link to="/services/business-process-automation" className="hover:text-cyan-400 transition-colors">Process Automation</Link></li>
               <li><Link to="/services/crm-hrms-solutions" className="hover:text-cyan-400 transition-colors">CRM & HRMS Systems</Link></li>
-              <li><Link to="/services/cloud-devops" className="hover:text-cyan-400 transition-colors">Cloud & DevOps</Link></li>
+              <li><Link to="/services/cloud-devops" className="hover:text-cyan-400 transition-colors">Cloud &amp; DevOps</Link></li>
+              <li><Link to="/services/domain-and-hosting" className="hover:text-cyan-400 transition-colors">Domains &amp; Cloud Hosting</Link></li>
               <li><Link to="/services/cybersecurity-solutions" className="hover:text-cyan-400 transition-colors">Cybersecurity Solutions</Link></li>
+              <li><a href="https://hosting.futurefingertech.com/" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-400 transition-colors text-cyan-300">Hosting Storefront ↗</a></li>
             </ul>
           </div>
 
